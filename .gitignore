@@ -1,0 +1,27 @@
+# Python cache
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Local environment
+.env
+
+# OS files
+.DS_Store
+
+# Generated synthetic artifacts
+/data/generated/
+/models/*.pt
+/reports/
+
+# Legacy generated files from previous iterations
+/data/mini_youtube8m.csv
+/data/user_behavior.json
+/data/train_ctr_samples.csv
+/data/video_embeddings.npy
+/data/video_embeddings.faiss
+/data/video_id_map.txt
+/models/ctr_mlp_model.pt
+
+# Local model caches
+.cache/

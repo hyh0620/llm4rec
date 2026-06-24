@@ -1,0 +1,16 @@
+# Core data & modeling
+numpy
+pandas
+scikit-learn
+torch
+
+# Retrieval
+faiss-cpu
+sentence-transformers
+
+# Optional natural-language explanations
+openai>=1.0.0
+python-dotenv
+
+# Testing
+pytest
